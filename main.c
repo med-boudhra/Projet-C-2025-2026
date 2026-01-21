@@ -31,13 +31,13 @@ vehicule fonct_saisie_vehicule()
 
     do
     {
-        printf("Entrer le nombre de jours loués : ");
+        printf("Entrer le nombre de jours louÃ©s : ");
         scanf("%d", &v.nbj);
     } while ((v.nbj < 0) || (v.nbj > 365));
 
     do
     {
-        printf("Entrer le coût annuel de maintenance : ");
+        printf("Entrer le coÃ»t annuel de maintenance : ");
         scanf("%lf", &v.cout);
     } while (v.cout < 0);
 
